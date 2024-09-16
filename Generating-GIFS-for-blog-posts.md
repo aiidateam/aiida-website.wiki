@@ -1,5 +1,3 @@
-# Generating GIFS for blog posts
-
 To generate high-quality GIFs, e.g., for showing new features in blog posts, you can follow these steps (note, this outlines the procedure followed by JG, improvements very welcome):
 
 ## Screen/terminal recording using OBS (or other software)
